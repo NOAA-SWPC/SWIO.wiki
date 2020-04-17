@@ -80,8 +80,9 @@ runSeq::
     @60.0
       ATM
     @
-    ATM -> AIO
     IPM
+    AIO
+    ATM -> AIO
     IO
     IPM -> IO
   @
